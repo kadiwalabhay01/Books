@@ -1,0 +1,18 @@
+{
+  "name": "google-books-nextjs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/next-with-wasm.js dev --webpack",
+    "build": "node scripts/next-with-wasm.js build --webpack",
+    "start": "node scripts/next-with-wasm.js start"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@next/swc-wasm-nodejs": "16.5.3"
+  }
+}
